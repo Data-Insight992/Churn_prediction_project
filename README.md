@@ -77,7 +77,8 @@ The models are evaluated on the test set using:
 - Recall
 - F1-score
 - Classification report
-- Confusion matrix (for Random Forest and XGBoost models)
+- Confusion matrix
+  
 The notebook also creates an accuracy comparison table for the three models.
 
 Deployment URL: https://customer-churn-3apr.onrender.com
